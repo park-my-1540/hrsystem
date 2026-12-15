@@ -2,6 +2,8 @@
 
 10~50명 규모를 가정한 PC 웹 학습 프로젝트. 가상 직원 정보만 사용한다. 운영 배포용 계정 관리, 공휴일 달력, 급여 및 휴가 기능은 포함하지 않는다.
 
+![가상 직원 3명의 부서별 인원, 월간 평가 진행률과 최근 근태 기록을 보여 주는 관리자 대시보드](docs/images/dashboard.png)
+
 ## VS Code에서 실행
 
 1. 이 폴더를 VS Code에서 연다. 현재 Mac에는 Node 20, Chrome, Homebrew MariaDB가 있고 .tools 안에 JDK 21, Maven 3.9.9가 준비돼 있다. 다른 Mac에서는 같은 도구를 설치하고 JAVA_HOME과 PATH를 설정한 후 `npm ci`를 실행한다.

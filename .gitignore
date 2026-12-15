@@ -2,3 +2,11 @@
 target/
 node_modules/
 src/main/resources/static/
+.env
+.env.*
+!.env.example
+*.login
+*.pem
+*.key
+*.log
+.DS_Store

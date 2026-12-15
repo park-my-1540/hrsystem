@@ -8,3 +8,4 @@
 - 실제 검사 진행은 npm run gate -- status와 .tools/gate/events.jsonl에서 확인한다. 이 파일이 없으면 승인도 없다. 새 대화에서 이전 PASS를 추정하지 않는다.
 - 변경 이유는 [기술 결정](decisions/001-stack.md), [검증 결정](decisions/002-verification.md), [정적 검사 결정](decisions/003-guardrails.md)에 있다. 새 결정은 번호, 배경, 선택, 영향, 재검토 조건을 남긴다.
 - [몽키 테스트](decisions/004-monkey.md)는 tests/monkey.js와 specs/monkey.md에서 관리한다.
+- README에는 테스트 DB의 가상 직원만 표시한 docs/images/dashboard.png를 고정해 사용한다. 실행 환경 전체를 공유하지 않는다.
